@@ -1,11 +1,26 @@
 {
   "game": "Win for Italia Team / Win for Life (6/40)",
   "source": "external-github-archive",
-  "exportedAt": "2026-12-14T09:31:54.368Z",
-  "count": 77,
-  "latestDate": "2026-12-13",
+  "exportedAt": "2026-12-15T15:27:16.893Z",
+  "count": 78,
+  "latestDate": "2026-12-14",
   "oldestDate": "2026-09-28",
   "draws": [
+    {
+      "id": "WFI-2026-078",
+      "contestNumber": 78,
+      "year": 2026,
+      "date": "2026-12-14",
+      "time": "20:00",
+      "numbers": [
+        4,
+        11,
+        17,
+        22,
+        27,
+        32
+      ]
+    },
     {
       "id": "WFI-2026-077",
       "contestNumber": 77,
